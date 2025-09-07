@@ -107,9 +107,9 @@
 
         async function predict() {
             var dic_class2information = {};
-            dic_class2information['안유진] = '스타쉽엔터테인먼트 소속 6인조 그룹 IVE의 멤버';
+            dic_class2information['안유진'] = '스타쉽엔터테인먼트 소속 6인조 그룹 IVE의 멤버.';
             dic_class2information['장원영'] = '스타쉽엔터테인먼트 소속 6인조 걸그룹 IVE의 멤버.';
-            dic_class2information['김채원'] = '하이브엔터테이먼트 소속 5인조 걸그룹 LE SSETAFIM의 멤버
+            dic_class2information['김채원'] = '하이브엔터테이먼트 소속 5인조 걸그룹 LE SSETAFIM의 멤버';
             var image = document.getElementById("face-image");
             const prediction = await model.predict(image, false);
             prediction.sort((a, b) => parseFloat(b.probability) - parseFloat(a.probability));
